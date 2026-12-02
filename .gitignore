@@ -1,0 +1,15 @@
+# Documents de travail, à ne pas mettre en ligne
+BRIEF.md
+*.docx
+IMG_2043.PNG
+
+# Photos originales du client (les versions web sont dans img/)
+Photo/
+dossier sans titre/
+
+# Copie de test
+test/
+
+# Fichiers cachés créés par macOS
+.DS_Store
+._*
