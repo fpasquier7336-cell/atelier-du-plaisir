@@ -1,0 +1,14 @@
+# Redirections permanentes (301) vers https://michel-pio.fr
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1. www.michel-pio.fr -> michel-pio.fr (en HTTPS, en une seule redirection)
+  RewriteCond %{HTTP_HOST} ^www\.michel-pio\.fr$ [NC]
+  RewriteRule ^(.*)$ https://michel-pio.fr/$1 [R=301,L]
+
+  # 2. Tout le trafic HTTP -> HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
