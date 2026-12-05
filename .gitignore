@@ -13,3 +13,6 @@ test/
 # Fichiers cachés créés par macOS
 .DS_Store
 ._*
+
+# Sauvegardes
+sauvegarde-*.txt
